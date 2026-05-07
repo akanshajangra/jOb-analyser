@@ -1,0 +1,27 @@
+# Data files (do not commit — too large / Kaggle ToS)
+data/raw/
+data/processed/*.csv
+data/processed/*.db
+
+# Saved models
+models/*.pkl
+
+# Jupyter artifacts
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
